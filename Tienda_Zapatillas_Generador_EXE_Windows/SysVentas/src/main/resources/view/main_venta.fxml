@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<AnchorPane fx:id="miContenedor" xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1" fx:controller="pe.edu.upeu.sysventas.controller.VentaController">
+  <children>
+    <VBox spacing="12" minWidth="840" styleClass="modulo-formulario" fillWidth="true"
+          AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+          AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+      <padding><Insets top="16" bottom="16" left="18" right="18"/></padding>
+      <Label text="Registro de ventas" styleClass="seccion"/>
+      <Label text="Cliente: escribe el DNI y presiona Enter para buscarlo. La dirección se registra manualmente si es nuevo."
+             wrapText="true" styleClass="texto-ayuda"/>
+      <GridPane hgap="13" vgap="7" maxWidth="Infinity" styleClass="grupo-campos">
+        <columnConstraints>
+          <ColumnConstraints minWidth="180" hgrow="ALWAYS" percentWidth="33"/>
+          <ColumnConstraints minWidth="190" hgrow="ALWAYS" percentWidth="34"/>
+          <ColumnConstraints minWidth="190" hgrow="ALWAYS" percentWidth="33"/>
+        </columnConstraints>
+        <Label text="Buscar DNI / RUC" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+        <Label text="Nombre o razón social" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+        <Label text="Dirección" GridPane.columnIndex="2" GridPane.rowIndex="0"/>
+        <TextField fx:id="autocompCliente" GridPane.columnIndex="0" GridPane.rowIndex="1"
+                   promptText="DNI + Enter" maxWidth="Infinity"/>
+        <TextField fx:id="razonSocial" GridPane.columnIndex="1" GridPane.rowIndex="1" maxWidth="Infinity"/>
+        <TextField fx:id="txtDireccion" GridPane.columnIndex="2" GridPane.rowIndex="1" maxWidth="Infinity"/>
+        <Label text="Documento seleccionado" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+        <TextField fx:id="dniRuc" GridPane.columnIndex="0" GridPane.rowIndex="3" editable="false" maxWidth="Infinity"/>
+        <HBox spacing="8" GridPane.columnIndex="1" GridPane.rowIndex="3">
+          <Button fx:id="btnFormCliente" text="Consultar DNI" onAction="#buscarClienteCdni" styleClass="btn-buscar"/>
+          <Button fx:id="btnRegCliente" text="Guardar cliente" onAction="#guardarCliente" styleClass="btn-guardar"/>
+        </HBox>
+        <Label fx:id="lblClienteEstado" text="Consulta el DNI antes de vender." wrapText="true" styleClass="estado-consulta"
+               GridPane.columnIndex="2" GridPane.rowIndex="3"/>
+      </GridPane>
+      <Label text="Zapatillas y cantidades" styleClass="seccion"/>
+      <GridPane hgap="12" vgap="6" maxWidth="Infinity" styleClass="grupo-campos">
+        <columnConstraints>
+          <ColumnConstraints minWidth="190" hgrow="ALWAYS" percentWidth="29"/>
+          <ColumnConstraints minWidth="190" hgrow="ALWAYS" percentWidth="29"/>
+          <ColumnConstraints minWidth="90" hgrow="SOMETIMES" percentWidth="20"/>
+          <ColumnConstraints minWidth="90" hgrow="SOMETIMES" percentWidth="22"/>
+        </columnConstraints>
+        <Label text="Buscar zapatilla" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+        <Label text="Modelo" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+        <Label text="Código" GridPane.columnIndex="2" GridPane.rowIndex="0"/>
+        <Label text="Stock disponible" GridPane.columnIndex="3" GridPane.rowIndex="0"/>
+        <TextField fx:id="autocompProducto" GridPane.columnIndex="0" GridPane.rowIndex="1" maxWidth="Infinity"/>
+        <TextField fx:id="nombreProducto" GridPane.columnIndex="1" GridPane.rowIndex="1" maxWidth="Infinity"/>
+        <TextField fx:id="codigoPro" GridPane.columnIndex="2" GridPane.rowIndex="1" maxWidth="Infinity"/>
+        <TextField fx:id="stockPro" GridPane.columnIndex="3" GridPane.rowIndex="1" maxWidth="Infinity"/>
+        <Label text="Cantidad" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+        <Label text="Precio unitario (S/)" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+        <Label text="Importe (S/)" GridPane.columnIndex="2" GridPane.rowIndex="2"/>
+        <TextField fx:id="cantidadPro" GridPane.columnIndex="0" GridPane.rowIndex="3" promptText="Pares" maxWidth="Infinity"/>
+        <TextField fx:id="punitPro" GridPane.columnIndex="1" GridPane.rowIndex="3" maxWidth="Infinity"/>
+        <TextField fx:id="preTPro" GridPane.columnIndex="2" GridPane.rowIndex="3" maxWidth="Infinity"/>
+        <Button fx:id="btnRegCarrito" text="Agregar al carrito" onAction="#registarPCarrito"
+                GridPane.columnIndex="3" GridPane.rowIndex="3" maxWidth="Infinity" styleClass="btn-guardar"/>
+      </GridPane>
+      <Label text="Productos agregados al carrito" styleClass="seccion"/>
+      <TableView fx:id="tableView" prefHeight="220" minHeight="150" VBox.vgrow="ALWAYS"/>
+      <GridPane hgap="12" vgap="6" maxWidth="Infinity" styleClass="grupo-campos">
+        <columnConstraints>
+          <ColumnConstraints hgrow="ALWAYS" percentWidth="18"/>
+          <ColumnConstraints hgrow="ALWAYS" percentWidth="18"/>
+          <ColumnConstraints hgrow="ALWAYS" percentWidth="18"/>
+          <ColumnConstraints hgrow="ALWAYS" percentWidth="20"/>
+          <ColumnConstraints hgrow="ALWAYS" percentWidth="26"/>
+        </columnConstraints>
+        <Label text="Base imponible" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+        <Label text="IGV" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+        <Label text="Descuento" GridPane.columnIndex="2" GridPane.rowIndex="0"/>
+        <Label text="Total de venta" GridPane.columnIndex="3" GridPane.rowIndex="0"/>
+        <TextField fx:id="txtBaseImp" GridPane.columnIndex="0" GridPane.rowIndex="1" editable="false" maxWidth="Infinity"/>
+        <TextField fx:id="txtIgv" GridPane.columnIndex="1" GridPane.rowIndex="1" editable="false" maxWidth="Infinity"/>
+        <TextField fx:id="txtDescuento" GridPane.columnIndex="2" GridPane.rowIndex="1" editable="false" maxWidth="Infinity"/>
+        <TextField fx:id="txtImporteT" GridPane.columnIndex="3" GridPane.rowIndex="1" editable="false" maxWidth="Infinity"/>
+        <Button fx:id="btnRegVenta" text="Registrar venta" onAction="#registrarVenta"
+                GridPane.columnIndex="4" GridPane.rowIndex="1" maxWidth="Infinity" styleClass="btn-guardar"/>
+      </GridPane>
+    </VBox>
+  </children>
+</AnchorPane>

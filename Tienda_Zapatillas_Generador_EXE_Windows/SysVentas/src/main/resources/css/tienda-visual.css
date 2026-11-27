@@ -1,0 +1,614 @@
+
+/* ==========================================
+   1. CONFIGURACIÓN GENERAL DE LA INTERFAZ
+   ========================================== */
+
+/* Define el tipo de letra, tamaño y color
+   de fondo general de la aplicación */
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+    -fx-background-color: #f4f7fb;
+}
+
+/* Diseño de los títulos principales */
+.titulo {
+    -fx-font-size: 23px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #175585;
+    -fx-padding: 18;
+}
+
+/* Diseño de los subtítulos de cada sección */
+.seccion {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #175585;
+}
+
+/* Espaciado del contenido de las ventanas */
+.contenido {
+    -fx-padding: 18;
+}
+
+/* Diseño del texto ubicado en el pie de página */
+.pie {
+    -fx-padding: 12;
+    -fx-text-fill: #465873;
+}
+
+/* Altura de las filas de las tablas */
+.table-row-cell {
+    -fx-cell-size: 35;
+}
+
+/* Cambia el cursor a una mano al pasar
+   por encima de los botones */
+.button {
+    -fx-cursor: hand;
+}
+
+
+/* ==========================================
+   2. FONDO PRINCIPAL DE LA TIENDA
+   ========================================== */
+
+/* Coloca la imagen de zapatillas como fondo
+   de la ventana principal */
+.tienda-fondo {
+    -fx-background-image: url("../img/fondo_zapatillas.png");
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+    -fx-background-repeat: no-repeat;
+}
+
+/* Diseña el banner superior de la tienda,
+   incluyendo su imagen y fondo oscuro */
+.banner {
+    -fx-padding: 18 26;
+    -fx-min-height: 150;
+    -fx-background-color: rgba(7, 19, 43, 0.80);
+    -fx-background-image: url("../img/fondo_zapatillas.png");
+    -fx-background-size: contain;
+    -fx-background-position: right center;
+    -fx-background-repeat: no-repeat;
+}
+
+/* Personaliza el título dentro del banner */
+.titulo {
+    -fx-text-fill: white;
+    -fx-font-size: 27px;
+    -fx-font-weight: bold;
+    -fx-padding: 0;
+}
+
+/* Personaliza el subtítulo del banner */
+.subtitulo {
+    -fx-text-fill: #d6e5ff;
+    -fx-font-size: 15px;
+}
+
+/* Diseño de las insignias o textos destacados */
+.insignia {
+    -fx-text-fill: #9bf4eb;
+    -fx-font-weight: bold;
+}
+
+
+/* ==========================================
+   3. BARRA DE MENÚS PRINCIPALES
+   ========================================== */
+
+/* Fondo y espaciado de la barra de menús */
+.menu-bar {
+    -fx-background-color: #101c34;
+    -fx-padding: 7 12;
+}
+
+/* Forma y espacio de los botones del menú */
+.menu-bar > .container > .menu-button {
+    -fx-background-radius: 6;
+    -fx-padding: 7 17;
+}
+
+/* Color y tipo de letra de los menús */
+.menu-bar > .container > .menu-button > .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* Color inicial del menú Archivo */
+.menu-archivo {
+    -fx-background-color: #245bc2;
+}
+
+/* Color inicial del menú Marcas */
+.menu-marcas {
+    -fx-background-color: #7443b9;
+}
+
+/* Color inicial del menú Editar */
+.menu-editar {
+    -fx-background-color: #087a75;
+}
+
+/* Color inicial del menú Ayuda */
+.menu-ayuda {
+    -fx-background-color: #ae481a;
+}
+
+/* Efecto al seleccionar o pasar el cursor
+   por los menús principales */
+.menu-bar > .container > .menu-button:hover,
+.menu-bar > .container > .menu-button:showing {
+    -fx-background-color: #425b86;
+}
+
+
+/* ==========================================
+   4. OPCIONES DESPLEGABLES DE LOS MENÚS
+   ========================================== */
+
+/* Fondo de los menús desplegables */
+.context-menu {
+    -fx-background-color: #f7f9ff;
+    -fx-background-radius: 6;
+    -fx-padding: 6;
+}
+
+/* Espacio de cada opción del menú */
+.menu-item {
+    -fx-padding: 9 18;
+}
+
+/* Color del texto de las opciones */
+.menu-item .label {
+    -fx-text-fill: #182d4d;
+}
+
+/* Colores de identificación para las marcas */
+.marca-nike .label {
+    -fx-text-fill: #a84011;
+}
+
+.marca-adidas .label {
+    -fx-text-fill: #174da5;
+}
+
+.marca-jordan .label {
+    -fx-text-fill: #ad244b;
+}
+
+.marca-puma .label {
+    -fx-text-fill: #087457;
+}
+
+.marca-newatletic .label {
+    -fx-text-fill: #6c32a6;
+}
+
+/* Resalta una opción del menú al seleccionarla */
+.menu-item:focused {
+    -fx-background-color: #245bc2;
+}
+
+.menu-item:focused .label {
+    -fx-text-fill: white;
+}
+
+
+/* ==========================================
+   5. PESTAÑAS Y PANELES DE NAVEGACIÓN
+   ========================================== */
+
+/* Hace transparentes los fondos de pestañas
+   y algunos contenedores */
+.tab-pane,
+.tab-content-area,
+.fondo-transparente,
+.fondo-transparente > .viewport {
+    -fx-background-color: transparent;
+}
+
+/* Fondo del encabezado de las pestañas */
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: rgba(12, 28, 54, 0.9);
+}
+
+/* Diseño inicial de las pestañas */
+.tab {
+    -fx-background-color: #7443b9;
+    -fx-padding: 8 15;
+}
+
+/* Diseño del texto de las pestañas */
+.tab .tab-label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+
+/* ==========================================
+   6. FORMULARIOS Y BÚSQUEDAS
+   ========================================== */
+
+/* Fondo y espacio del contenido */
+.contenido {
+    -fx-padding: 18;
+    -fx-background-color: transparent;
+}
+
+/* Diseño de los paneles de búsqueda
+   y formularios de registro */
+.barra-busqueda,
+.panel-formulario {
+    -fx-background-color: rgba(250, 252, 255, 0.96);
+    -fx-background-radius: 10;
+    -fx-padding: 14;
+}
+
+/* Títulos de las secciones de formularios */
+.seccion {
+    -fx-text-fill: #19365b;
+    -fx-font-size: 16px;
+}
+
+/* Altura de los campos de texto
+   y listas desplegables */
+.text-field,
+.combo-box {
+    -fx-pref-height: 31;
+}
+
+/* Diseño general inicial de los botones */
+.button {
+    -fx-background-radius: 6;
+    -fx-padding: 8 12;
+    -fx-cursor: hand;
+}
+
+
+/* ==========================================
+   7. BOTONES DE GUARDAR, NUEVO Y BUSCAR
+   ========================================== */
+
+/* Color inicial del botón Guardar */
+.btn-guardar {
+    -fx-background-color: #087a60;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* Color inicial del botón Nuevo */
+.btn-nuevo {
+    -fx-background-color: #ae481a;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* Color inicial del botón Buscar */
+.btn-buscar {
+    -fx-background-color: #245bc2;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* Efectos iniciales al pasar el mouse */
+.btn-guardar:hover {
+    -fx-background-color: #065d49;
+}
+
+.btn-nuevo:hover {
+    -fx-background-color: #863613;
+}
+
+.btn-buscar:hover {
+    -fx-background-color: #194497;
+}
+
+
+/* ==========================================
+   8. TABLAS DE PRODUCTOS, CLIENTES Y VENTAS
+   ========================================== */
+
+/* Fondo y bordes de las tablas */
+.table-view {
+    -fx-background-color: #fafcff;
+    -fx-background-radius: 10;
+    -fx-padding: 5;
+}
+
+/* Diseño de los encabezados de las columnas */
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: #dfebfb;
+    -fx-size: 38;
+}
+
+/* Color de los títulos de las columnas */
+.table-view .column-header .label {
+    -fx-text-fill: #19365b;
+}
+
+/* Color de las filas impares */
+.table-row-cell:odd {
+    -fx-background-color: #edf3fc;
+}
+
+/* Color de la fila seleccionada */
+.table-row-cell:selected {
+    -fx-background-color: #245bc2;
+}
+
+/* Texto blanco de las filas seleccionadas */
+.table-row-cell:selected .text {
+    -fx-fill: white;
+}
+
+
+/* ==========================================
+   9. MENSAJES Y PIE DE PÁGINA
+   ========================================== */
+
+/* Diseño de mensajes informativos */
+.mensaje {
+    -fx-text-fill: #19365b;
+    -fx-font-size: 12px;
+}
+
+/* Pie de página de la aplicación */
+.pie {
+    -fx-background-color: rgba(7, 19, 43, 0.94);
+    -fx-text-fill: #e1ebfa;
+    -fx-padding: 12;
+}
+
+
+/* ==========================================
+   10. AJUSTES GENERALES DE LA TIENDA
+   ========================================== */
+
+/* Pie de página cuando existe fondo de tienda */
+.tienda-fondo .pie {
+    -fx-background-color: rgba(7,19,43,.88);
+    -fx-text-fill: white;
+}
+
+/* Fondo del contenido de las pestañas */
+.tienda-fondo .tab-content-area {
+    -fx-background-color: rgba(245,248,255,.93);
+}
+
+/* Bordes de los formularios */
+.tienda-fondo .panel-formulario {
+    -fx-border-color: #dfe8f6;
+    -fx-border-radius: 10;
+}
+
+/* Fondo blanco para las tablas */
+.tienda-fondo .table-view {
+    -fx-background-color: white;
+}
+
+
+/* ==========================================
+   11. FORMULARIOS DE REGISTRO - V4
+   ========================================== */
+
+/* Fondo de las ventanas de formulario */
+.modulo-formulario {
+    -fx-background-color: #f4f7fb;
+}
+
+/* Diseño de los textos dentro del formulario */
+.modulo-formulario .label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #19365b;
+}
+
+/* Diseño de los títulos de cada formulario */
+.modulo-formulario .seccion {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-padding: 2 0 3 0;
+}
+
+/* Texto de ayuda para el usuario */
+.modulo-formulario .texto-ayuda {
+    -fx-text-fill: #435a74;
+}
+
+/* Agrupación de campos como DNI, nombre,
+   dirección, precios y cantidades */
+.modulo-formulario .grupo-campos {
+    -fx-background-color: white;
+    -fx-padding: 12;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #d8e4f0;
+}
+
+/* Altura y tamaño de los campos de texto */
+.modulo-formulario .text-field {
+    -fx-min-height: 36px;
+    -fx-pref-height: 36px;
+    -fx-font-size: 13px;
+}
+
+/* Tamaño de los botones en los formularios */
+.modulo-formulario .button {
+    -fx-min-height: 35px;
+    -fx-font-size: 13px;
+    -fx-padding: 7 12;
+}
+
+/* Mensaje informativo durante la consulta
+   automática del DNI */
+.modulo-formulario .estado-consulta {
+    -fx-text-fill: #1d5074;
+    -fx-background-color: #e7f1f9;
+    -fx-padding: 10;
+    -fx-background-radius: 5;
+}
+
+/* Diseño inicial del botón Eliminar */
+.modulo-formulario .btn-eliminar {
+    -fx-background-color: #b54545;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* Efecto inicial del botón Eliminar */
+.modulo-formulario .btn-eliminar:hover {
+    -fx-background-color: #8c3333;
+}
+
+/* Altura mínima de las tablas */
+.modulo-formulario .table-view {
+    -fx-min-height: 170px;
+}
+
+/* Permite que los títulos de las columnas
+   ocupen varias líneas si son muy largos */
+.modulo-formulario .table-view .column-header .label {
+    -fx-wrap-text: true;
+    -fx-font-size: 12px;
+}
+
+/* Evita que los textos largos se corten
+   dentro de los formularios */
+.panel-formulario .label {
+    -fx-wrap-text: true;
+}
+
+/* Espaciado de las etiquetas en los campos */
+.panel-formulario .grid-pane .label {
+    -fx-padding: 1 0 1 0;
+}
+
+/* Diseño inicial para botones Eliminar */
+.btn-eliminar {
+    -fx-background-color: #ad4444;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.btn-eliminar:hover {
+    -fx-background-color: #853434;
+}
+
+
+/* ==========================================
+   12. DISEÑO NEUTRO DE LOS BOTONES - V5
+   ========================================== */
+
+/* Esta sección reemplaza la apariencia de
+   los botones de colores por botones grises.
+
+   Se utiliza en los módulos de clientes,
+   zapatillas, ventas y otros formularios.
+
+   No cambia lo que hacen los botones,
+   solamente modifica su presentación. */
+
+.root .button,
+.modulo-formulario .button,
+.panel-formulario .button {
+    -fx-background-color: #e5e7eb;
+    -fx-text-fill: #242930;
+    -fx-font-size: 13px;
+    -fx-font-weight: normal;
+    -fx-padding: 8 13;
+    -fx-background-radius: 5;
+    -fx-border-color: #b7bec7;
+    -fx-border-width: 1;
+    -fx-border-radius: 5;
+    -fx-cursor: hand;
+    -fx-effect: null;
+}
+
+/* El botón cambia a un gris ligeramente
+   más oscuro al pasar el mouse */
+.root .button:hover,
+.modulo-formulario .button:hover,
+.panel-formulario .button:hover {
+    -fx-background-color: #d7dbe1;
+    -fx-text-fill: #242930;
+    -fx-border-color: #929ca8;
+}
+
+/* Efecto cuando presionamos un botón */
+.root .button:pressed,
+.modulo-formulario .button:pressed,
+.panel-formulario .button:pressed {
+    -fx-background-color: #c8cdd5;
+    -fx-text-fill: #242930;
+}
+
+/* Diseño de botones deshabilitados */
+.root .button:disabled,
+.modulo-formulario .button:disabled,
+.panel-formulario .button:disabled {
+    -fx-background-color: #ebedef;
+    -fx-text-fill: #626973;
+    -fx-border-color: #d1d5da;
+    -fx-opacity: 0.85;
+}
+
+
+/* ==========================================
+   13. DISEÑO NEUTRO DE LOS MENÚS - V5
+   ========================================== */
+
+/* Hace que Archivo, Marcas, Editar y Ayuda
+   utilicen el mismo color gris */
+.menu-archivo,
+.menu-marcas,
+.menu-editar,
+.menu-ayuda,
+.menu-bar > .container > .menu-button {
+    -fx-background-color: #e5e7eb;
+    -fx-background-radius: 4;
+}
+
+/* Texto oscuro para los menús principales */
+.menu-bar > .container > .menu-button > .label {
+    -fx-text-fill: #242930;
+    -fx-font-weight: normal;
+}
+
+/* Cambio de color al pasar el mouse
+   por una opción del menú */
+.menu-bar > .container > .menu-button:hover,
+.menu-bar > .container > .menu-button:showing {
+    -fx-background-color: #d7dbe1;
+}
+
+
+/* ==========================================
+   14. DISEÑO NEUTRO DE LAS PESTAÑAS - V5
+   ========================================== */
+
+/* Color gris de las pestañas */
+.tab {
+    -fx-background-color: #e5e7eb;
+}
+
+/* Diferencia la pestaña que está abierta */
+.tab:selected {
+    -fx-background-color: #d1d6dd;
+}
+
+/* Texto de las pestañas */
+.tab .tab-label {
+    -fx-text-fill: #242930;
+    -fx-font-weight: normal;
+}
+
+/* Efecto al pasar el mouse por una pestaña */
+.tab:hover {
+    -fx-background-color: #d7dbe1;
+}
+/*Rojo.Red , verde Green ,naranja , Orange, azul , Blue, amarillo Yellow, morado Purple,Rosado Pink
+
+

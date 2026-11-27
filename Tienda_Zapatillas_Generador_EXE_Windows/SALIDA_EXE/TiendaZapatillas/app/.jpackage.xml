@@ -1,0 +1,9 @@
+<?xml version="1.0" ?>
+<jpackage-state version="26" platform="windows">
+  <app-version>1.0</app-version>
+  <main-launcher name="TiendaZapatillas">
+    <description>TiendaZapatillas</description>
+  </main-launcher>
+  <add-launcher name="TiendaZapatillas-Diagnostico">
+    <description>TiendaZapatillas</description>
+  </add-launcher></jpackage-state>

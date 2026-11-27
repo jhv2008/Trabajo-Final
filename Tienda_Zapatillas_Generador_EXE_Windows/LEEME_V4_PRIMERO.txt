@@ -1,0 +1,4 @@
+TiendaZapatillas V4 — Enter en DNI, mejoras visuales, edición/eliminación de clientes y productos.
+Ver SysVentas/docs/NOVEDADES_V4_CLIENTES_INTERFAZ.md
+Para regenerar el EXE: ejecutar CREAR_EXE_WINDOWS.cmd (con JDK 21+ y Maven).
+NO se incluye una base de datos de usuario ni un EXE compilado.

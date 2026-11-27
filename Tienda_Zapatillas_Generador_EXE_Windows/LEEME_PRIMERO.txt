@@ -1,0 +1,8 @@
+TIENDA DE ZAPATILLAS - VERSION CORREGIDA V3
+
+1. Lee LEEME_CORRECCIONES_V3.md.
+2. Respalda la base H2 con la tienda y DBeaver cerrados.
+3. Ejecuta CREAR_EXE_WINDOWS.cmd para compilar, probar y generar el EXE.
+4. Si la compilacion falla, conserva las ultimas lineas de la consola.
+
+Se preserva la version anterior; no se incluye la base de datos real en el ZIP.

@@ -1,0 +1,24 @@
+TIENDA DE ZAPATILLAS - V5 / BOTONES SIN COLORES LLAMATIVOS
+
+Cambio solicitado: diseño de los botones, sin modificar la lógica.
+- Todos los botones (Guardar, Buscar, Editar, Eliminar, Nuevo, Consultar DNI,
+  Registrar venta, Imprimir, Exportar PDF, Ingresar, etc.) comparten fondo gris claro,
+  letras oscuras y borde discreto.
+- Estado hover: gris ligeramente más oscuro. Estado deshabilitado: gris atenuado.
+- Los menús y pestañas ya no cambian de color según la opción.
+- El comprobante no lleva colores en línea que prevalezcan sobre la hoja de estilos.
+- Se conservaron los onAction, fx:id, FXML, clases Java, base H2 y script EXE.
+
+CAMBIOS TECNICOS:
+  SysVentas/src/main/resources/css/tienda-visual.css
+  SysVentas/src/main/resources/view/main_comprobante.fxml
+
+COMO USAR:
+1. Conserva copia de tu version que ya funciona.
+2. Extrae este ZIP en una carpeta distinta.
+3. Abre SysVentas en IntelliJ para comprobar la apariencia.
+4. Con SysVentas cerrado y DBeaver desconectado, ejecuta CREAR_EXE_WINDOWS.cmd
+   si quieres reemplazar el ejecutable.
+5. Abre SALIDA_EXE/TiendaZapatillas/TiendaZapatillas.exe
+
+IMPORTANTE: el EXE anterior no cambia hasta que vuelvas a compilar.

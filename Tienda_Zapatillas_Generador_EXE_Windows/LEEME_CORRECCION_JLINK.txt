@@ -1,0 +1,17 @@
+Tienda Zapatillas - corrección de jlink
+======================================
+ERROR CORREGIDO: "directory already exists: RUNTIME_TEMPORAL"
+
+Para usar esta actualización sin extraer todo de nuevo:
+1. Cierra la ventana de CMD del generador.
+2. En tu carpeta Tienda_Zapatillas_Generador_EXE_Windows, sustituye
+   CREAR_EXE_WINDOWS.ps1 por el archivo actualizado del ZIP.
+3. No cambies CREAR_EXE_WINDOWS.cmd; ejecuta ese archivo como antes.
+
+Causa: jlink necesita una ruta de salida que todavía no exista.
+El script limpia RUNTIME_TEMPORAL y permite que jlink la cree.
+Solo limpia las tres carpetas temporales de compilación.
+No toca AppData\Local\TiendaZapatillas\data ni tu base de datos.
+
+Si deseas trabajar con el paquete completo, extrae este ZIP en otra
+carpeta y ejecuta CREAR_EXE_WINDOWS.cmd.

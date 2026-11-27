@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="pe.edu.upeu.sysventas.controller.CambiarClaveController" spacing="12" maxWidth="550">
+  <padding><Insets top="25" left="25" right="25" bottom="25"/></padding>
+  <Label text="Cambiar contraseña" style="-fx-font-size:22px;-fx-font-weight:bold;"/>
+  <Label text="Usa una contraseña distinta de la anterior (mínimo 10 caracteres)."/>
+  <Label text="Contraseña actual"/><PasswordField fx:id="actual"/>
+  <Label text="Contraseña nueva"/><PasswordField fx:id="nueva"/>
+  <Label text="Repetir nueva contraseña"/><PasswordField fx:id="repetida"/>
+  <Button text="Guardar nueva contraseña" onAction="#guardar"/>
+</VBox>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<AnchorPane fx:id="miContenedor" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="pe.edu.upeu.sysventas.controller.ProductoController">
+ <children><VBox spacing="14" minWidth="760" styleClass="contenido" AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+  <HBox spacing="14" alignment="CENTER_LEFT" styleClass="barra-busqueda">
+   <Label text="Gestionar zapatillas" styleClass="seccion"/><Region HBox.hgrow="ALWAYS"/>
+   <Label text="Buscar"/><TextField fx:id="txtFiltroDato" promptText="Buscar modelo o marca" prefWidth="250" />
+   <Button text="Buscar" onAction="#listar" styleClass="btn-buscar"/>
+   <Button text="Mostrar todas" onAction="#mostrarTodos" styleClass="btn-nuevo"/>
+  </HBox>
+  <HBox spacing="18" VBox.vgrow="ALWAYS">
+   <VBox spacing="12" prefWidth="405" minWidth="380" styleClass="panel-formulario">
+    <Label text="Formulario de zapatilla" styleClass="seccion"/>
+    <GridPane hgap="10" vgap="10">
+     <columnConstraints><ColumnConstraints minWidth="135"/><ColumnConstraints hgrow="ALWAYS"/></columnConstraints>
+     <children>
+      <Label text="Tipo" GridPane.rowIndex="0"/><ComboBox fx:id="cbxTipoProducto" maxWidth="Infinity" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+      <Label text="Modelo" GridPane.rowIndex="1"/><TextField fx:id="txtNombreProducto" promptText="Ejemplo: Air Runner" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+      <Label text="Precio S/" GridPane.rowIndex="2"/><TextField fx:id="txtPUnit" promptText="249.90" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+      <Label text="Precio anterior S/" GridPane.rowIndex="3"/><TextField fx:id="txtPUnitOld" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+      <Label text="Utilidad S/" GridPane.rowIndex="4"/><TextField fx:id="txtUtilidad" GridPane.columnIndex="1" GridPane.rowIndex="4"/>
+      <Label text="Stock" GridPane.rowIndex="5"/><TextField fx:id="txtStock" GridPane.columnIndex="1" GridPane.rowIndex="5"/>
+      <Label text="Stock anterior" GridPane.rowIndex="6"/><TextField fx:id="txtStockOld" GridPane.columnIndex="1" GridPane.rowIndex="6"/>
+      <Label text="Talla" GridPane.rowIndex="7"/>
+      <TextField fx:id="txtTalla" promptText="Ejemplo: 38" GridPane.columnIndex="1" GridPane.rowIndex="7"/>
+      <Label text="Marca" GridPane.rowIndex="8"/><ComboBox fx:id="cbxMarca" maxWidth="Infinity" GridPane.columnIndex="1" GridPane.rowIndex="8"/>
+      <Label text="Categoría" GridPane.rowIndex="9"/><ComboBox fx:id="cbxCategoria" maxWidth="Infinity" GridPane.columnIndex="1" GridPane.rowIndex="9"/>
+      <Label text="Unidad de venta" GridPane.rowIndex="10"/><ComboBox fx:id="cbxUnidMedida" maxWidth="Infinity" GridPane.columnIndex="1" GridPane.rowIndex="10"/>
+     </children>
+    </GridPane>
+    <FlowPane hgap="10" vgap="8"><Button text="Guardar" onAction="#onGuardar" styleClass="btn-guardar"/><Button text="Cancelar / Nuevo" onAction="#clearForm" styleClass="btn-nuevo"/></FlowPane>
+    <Label fx:id="lbnMsg" wrapText="true" maxWidth="340" styleClass="mensaje"/>
+   </VBox>
+   <VBox spacing="10" HBox.hgrow="ALWAYS" minWidth="390">
+     <Label text="Inventario de zapatillas" styleClass="seccion"/>
+     <TableView fx:id="tableView" VBox.vgrow="ALWAYS"/>
+     <FlowPane hgap="10" vgap="8">
+       <Button text="Editar selección" onAction="#editarSeleccionado" styleClass="btn-buscar"/>
+       <Button text="Eliminar selección" onAction="#eliminarSeleccionado" styleClass="btn-eliminar"/>
+     </FlowPane>
+    </VBox>
+  </HBox>
+ </VBox></children>
+</AnchorPane>

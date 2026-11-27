@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="pe.edu.upeu.sysventas.controller.MainComprobanteController"
+      spacing="0"
+      >
+
+    <!-- Barra de herramientas-->
+    <ToolBar >
+        <Label text="Comprobante de Pago"/>
+        <Region HBox.hgrow="ALWAYS"/>
+
+        <Button fx:id="btnImprimir"
+                text="🖨  Imprimir"
+                onAction="#onImprimir"/>
+
+        <Button fx:id="btnExportarPdf"
+                text="⬇  Exportar PDF"
+                onAction="#onExportarPdf"/>
+    </ToolBar>
+
+    <!--Visor: ScrollPane con fondo gris, contenido inyectado por código-->
+    <ScrollPane fx:id="scrollVisor"
+                fitToWidth="true"
+                VBox.vgrow="ALWAYS"
+                style="-fx-background-color: #e0e0e0;"/>
+
+
+
+</VBox>

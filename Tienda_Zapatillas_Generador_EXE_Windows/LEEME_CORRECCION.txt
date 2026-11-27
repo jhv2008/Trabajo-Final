@@ -1,0 +1,17 @@
+TIENDA ZAPATILLAS - GENERADOR EXE CORREGIDO
+
+Correccion del fallo de PowerShell: "No se puede sobrescribir la variable home".
+Se renombro el parametro reservado $home a $jdkPath. Tambien se ajusto
+la forma en que se pasan argumentos a Maven, jlink y jpackage.
+
+INSTRUCCIONES
+1) Extrae el ZIP en una carpeta nueva de Windows.
+2) Abre esa carpeta y ejecuta CREAR_EXE_WINDOWS.cmd.
+3) El generador buscara el JDK 21+ en JAVA_HOME o en la carpeta .jdks.
+4) Si termina bien: SALIDA_EXE\TiendaZapatillas\TiendaZapatillas.exe
+
+NO hace falta desactivar la proteccion de Windows. Si el archivo es
+bloqueado, se puede ejecutar el proceso desde las herramientas oficiales
+de IntelliJ en lugar de desactivar protecciones.
+
+Se conserva el codigo fuente y NO se modifican los archivos de datos H2.
