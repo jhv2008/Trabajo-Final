@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane fx:id="bp" styleClass="tienda-fondo" prefWidth="1180" prefHeight="730" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="pe.edu.upeu.sysventas.controller.MainguiController">
+  <top><VBox fx:id="contenedorSuperior">
+    <MenuBar fx:id="menuBar"/>
+    <VBox styleClass="banner" spacing="8">
+      <Label text="TIENDA DE ZAPATILLAS" styleClass="titulo" />
+      <Label text="Encuentra tu estilo, elige tu talla." styleClass="subtitulo" />
+      <Label text="NIKE  ·  ADIDAS  ·  JORDAN  ·  PUMA  ·  NEW ATLETIC" styleClass="insignia" />
+    </VBox>
+  </VBox></top>
+  <center><TabPane fx:id="tabPane" tabClosingPolicy="UNAVAILABLE"/></center>
+  <bottom><Label text="Tienda de Zapatillas  |  Inventario · Ventas · Comprobantes  |  Español · English · Français" styleClass="pie"/></bottom>
+</BorderPane>
